@@ -1672,7 +1672,7 @@ intros b; unfold FtoRradix, FtoR in |- *; simpl in |- *; auto with real.
 Qed.
 
 Theorem FboundedFzero : forall b : Fbound, Fbounded b (Fzero (- dExp b)).
-intros b; repeat (split; simpl in |- *).
+intros b; repeat (split; simpl in |- * ).
 replace 0%Z with (- 0)%Z; [ idtac | simpl in |- *; auto ].
 apply Zeq_le; auto with arith.
 Qed.
